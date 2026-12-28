@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accounts Assistant, Semester V | Shah N H Commerce College, Valsad</title>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;800&family=Noto+Sans:wght@400;600&family=Noto+Sans+Gujarati&family=Noto+Sans+Tamil&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f7faf6;--card:#fff;--ink:#16221d;--green:#1d5a41;--rule:#c4d8cd;--red:#b3403a;--band:#e6f0e9}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#111815;--card:#18221e;--ink:#e6eee9;--green:#8fd0ae;--rule:#30443a;--red:#ee8b84;--band:#1e2c25}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Noto Sans","Noto Sans Gujarati","Noto Sans Tamil",system-ui,sans-serif}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,8vw,4.2rem);font-weight:800;color:var(--green)}
+h2{font-size:1.8rem;border-bottom:3px double var(--green);padding-bottom:6px}
+nav{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--rule);display:flex;gap:18px;overflow-x:auto;padding:12px 16px;white-space:nowrap;z-index:2}
+a{color:var(--green)}a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main{max-width:980px;margin:auto;padding:0 16px 0 28px;border-left:3px double var(--red)}
+section{padding:36px 0 8px}
+.tag{font-size:1.15rem;max-width:36em}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--rule);padding:16px}
+.notice{background:var(--band);border-left:4px solid var(--green);padding:14px 16px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card);font-size:.93rem}
+th,td{border:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--band)}tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--band) 45%,transparent)}
+#next{font-size:1.2rem;font-weight:600;border:2px solid var(--red);padding:14px 16px;background:var(--card)}
+button{font:inherit;padding:6px 16px;border:1px solid var(--green);background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--green);color:var(--paper)}
+.soon{opacity:.75}footer{padding:30px 0;font-size:.9rem}
+@media print{nav{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections">
+<a href="#home">Home</a><a href="#outcomes">Outcomes</a><a href="#plan">Work plan</a><a href="#calendar">Calendar</a><a href="#materials">Materials</a><a href="#corner">Language corner</a><a href="#assessment">Assessment</a><a href="#contact">Contact</a>
+</nav>
+<main>
+
+<section id="home">
+<h1>Accounts Assistant</h1>
+<p class="tag">From the first voucher to the final balance sheet: record it, check it, explain it.</p>
+<p>Shah N H Commerce College, Valsad<br>BFSI (UGC Approved Course), Semester V, 3 credits</p>
+<div class="duo">
+<div class="box"><h3>Heli Jigar Pathak</h3><p>Computer Center Head, Computer Department<br><a href="mailto:helishahnhcc@gmail.com">helishahnhcc@gmail.com</a></p></div>
+<div class="notice"><h3>Announcement</h3><p>The course opens on 1 January 2027 and weekly classes begin on 4 January. Keep your notebook and a calculator ready. Do not type real bank, PAN or Aadhaar details into any AI tool.</p></div>
+</div>
+</section>
+
+<section id="outcomes">
+<h2>Course outcomes</h2>
+<div class="wrap"><table>
+<thead><tr><th>CO</th><th>On completion you can</th><th>Bloom level</th><th>PO mapping (3 strong, 1 low)</th></tr></thead>
+<tbody>
+<tr><td>CO1</td><td>Explain accounting concepts, terms and the path from source document to ledger</td><td>K2 Understand</td><td>PO3 (2), PO4 (2), PO5 (1), PO6 (1)</td></tr>
+<tr><td>CO2</td><td>Record cash, bank, purchase and sales transactions and prepare a reconciliation and trial balance</td><td>K3 Apply</td><td>PO3 (3), PO4 (3), PO7 (1)</td></tr>
+<tr><td>CO3</td><td>Prepare final accounts of a sole trader with adjustments</td><td>K3 Apply</td><td>PO1 (1), PO4 (1), PO5 (3)</td></tr>
+<tr><td>CO4</td><td>Prepare receipts and payments and income and expenditure accounts</td><td>K3 Apply</td><td>PO3 (2), PO5 (2), PO7 (1)</td></tr>
+<tr><td>CO5</td><td>Analyse cash flow, equity changes and ratios to reach a conclusion</td><td>K4 Analyse</td><td>PO5 (3), PO6 (2), PO8 (1)</td></tr>
+</tbody></table></div>
+<p>PO1 tax, PO3 receipts and reconciliation, PO4 purchases and sales, PO5 financial statements, PO6 communication, PO7 integrity, PO8 teamwork.</p>
+</section>
+
+<section id="plan">
+<h2>Work plan</h2>
+<div class="wrap"><table>
+<thead><tr><th>Week (from)</th><th>Unit and topic</th><th>Hours</th><th>CO</th><th>Teaching method</th><th>Activity</th></tr></thead>
+<tbody id="weeks"></tbody></table></div>
+</section>
+
+<section id="calendar">
+<h2>Calendar</h2>
+<p id="next" role="status">See the dates below.</p>
+<div class="wrap"><table>
+<thead><tr><th>Date</th><th>Event</th></tr></thead>
+<tbody>
+<tr><td>1 January 2027</td><td>Course opens</td></tr>
+<tr><td>4 January 2027</td><td>Weekly classes begin</td></tr>
+<tr><td>26 January 2027</td><td>Republic Day, no class</td></tr>
+<tr><td>30 April 2027</td><td>Assignment 1 due: books, reconciliation and final accounts (CO1 to CO3)</td></tr>
+<tr><td>31 May 2027</td><td>Assignment 2 due: club accounts and ratio report (CO4, CO5)</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="materials">
+<h2>Materials</h2>
+<div class="duo" id="cards"></div>
+</section>
+
+<section id="corner">
+<h2>Gujarati and Tamil corner</h2>
+<p><button data-l="gu" aria-pressed="true">ગુજરાતી</button> <button data-l="ta" aria-pressed="false">தமிழ்</button></p>
+<div id="sum"></div>
+</section>
+
+<section id="assessment">
+<h2>Assessment</h2>
+<div class="wrap"><table>
+<thead><tr><th>Component</th><th>Marks</th><th>Weightage</th></tr></thead>
+<tbody>
+<tr><td>Two assignments</td><td>10</td><td>10%</td></tr>
+<tr><td>Unit tests and practicals</td><td>10</td><td>10%</td></tr>
+<tr><td>Audit and defend (AI-prepared accounts)</td><td>20</td><td>20%</td></tr>
+<tr><td>Semester-end examination</td><td>60</td><td>60%</td></tr>
+</tbody></table></div>
+<p>Minimum attendance: 75%.</p>
+<h3>Assignment rubric (each assignment, 5 marks)</h3>
+<div class="wrap"><table>
+<thead><tr><th>Criterion</th><th>Full marks when</th><th>Marks</th></tr></thead>
+<tbody>
+<tr><td>Accuracy</td><td>Entries, totals and balances are correct</td><td>2</td></tr>
+<tr><td>Working</td><td>Every figure can be traced to a voucher or calculation</td><td>2</td></tr>
+<tr><td>Presentation and AI disclosure</td><td>Proper format; any AI use is stated</td><td>1</td></tr>
+</tbody></table></div>
+<h3>Audit and defend rubric (20 marks)</h3>
+<div class="wrap"><table>
+<thead><tr><th>Stage</th><th>Full marks when</th><th>Marks</th></tr></thead>
+<tbody>
+<tr><td>Marked-up audit</td><td>Planted errors found and corrected with evidence</td><td>6</td></tr>
+<tr><td>New adjustment in class</td><td>Solved correctly without help</td><td>6</td></tr>
+<tr><td>Five-minute viva</td><td>You explain your own corrections</td><td>6</td></tr>
+<tr><td>Verification log</td><td>States what was checked, and against what</td><td>2</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="box">
+<p><strong>Faculty:</strong> Heli Jigar Pathak<br><strong>E-mail:</strong> <a href="mailto:helishahnhcc@gmail.com">helishahnhcc@gmail.com</a><br><strong>Office hours:</strong> to be announced<br><strong>LMS:</strong> link to be added</p>
+</div>
+</section>
+<footer>Shah N H Commerce College, Valsad</footer>
+</main>
+
+<script>
+// Units: [title, CO, hours per week, topics per week, method, activity]
+const U=[
+["1: Concepts and book keeping","CO1, CO2",[9,9,9,9],["Concepts and terminology","Book keeping and vouchers","Journal entries","Ledger and subsidiary books"],"Lecture, demonstration","Vouchers to ledger"],
+["2: Cash, bank and trial balance","CO2",[10,9,9],["Cash book and petty cash","Bank reconciliation","Trial balance and rectification"],"Problem-solving lab","Find the error in a reconciliation"],
+["3: Final accounts","CO3",[10,10,10,10],["Trading account","Profit and loss account","Balance sheet and adjustments","Depreciation and provisions"],"Case method, lab","Tapi Traders case"],
+["4: Not-for-profit accounts","CO4",[8,8],["Receipts and payments","Income and expenditure"],"Peer instruction","Accounts of a club"],
+["5: Cash flow and ratios","CO5",[10,10,10],["Cash flow and fund flow","Equity statement","Ratio analysis"],"Case discussion","Advice note to an owner"]];
+const $=id=>document.getElementById(id);
+let d=new Date(2027,0,4),w=1;
+$("weeks").innerHTML=U.flatMap(u=>u[3].map((t,i)=>{
+  const from=d.toLocaleDateString("en-GB",{day:"numeric",month:"short"});d.setDate(d.getDate()+7);
+  return `<tr><td>${w++} (${from})</td><td>Unit ${u[0].split(":")[0]}: ${t}</td><td>${u[2][i]}</td><td>${u[1]}</td><td>${u[4]}</td><td>${u[5]}</td></tr>`;
+})).join("");
+$("cards").innerHTML=U.map((u,i)=>`<div class="box"><h3>Unit ${u[0]}</h3><p class="soon">Notes: to be added<br>Slides: to be added<br>Video: to be added</p><p><a href="quiz.html">Open the course quiz</a></p></div>`).join("");
+
+const S={
+gu:["Unit 1: Accounting concepts સમજો. દરેક વ્યવહાર voucher પરથી journal માં અને પછી ledger માં નોંધાય છે.",
+"Unit 2: Cash book અને pass book ની બાકી અલગ કેમ પડે છે તે bank reconciliation બતાવે છે. Trial balance મળે તો પણ ભૂલ હોઈ શકે.",
+"Unit 3: Trading અને profit and loss account નફો બતાવે છે. Balance sheet મિલકત અને દેવાં બતાવે છે.",
+"Unit 4: નફાના હેતુ વગરની સંસ્થા receipts and payments account અને income and expenditure account બનાવે છે.",
+"Unit 5: Cash flow રોકડ ક્યાંથી આવી અને ક્યાં ગઈ તે બતાવે છે. Ratios થી ધંધાની સ્થિતિ સમજાય છે."],
+ta:["Unit 1: Accounting concepts-ஐப் புரிந்துகொள்ளுங்கள். ஒவ்வொரு பரிவர்த்தனையும் voucher-லிருந்து journal-க்கும், பிறகு ledger-க்கும் செல்கிறது.",
+"Unit 2: Cash book, pass book இருப்புகள் ஏன் வேறுபடுகின்றன என்பதை bank reconciliation காட்டுகிறது. Trial balance சரியாக இருந்தாலும் பிழைகள் இருக்கலாம்.",
+"Unit 3: Trading மற்றும் profit and loss account இலாபத்தைக் காட்டுகின்றன. Balance sheet சொத்துகளையும் பொறுப்புகளையும் காட்டுகிறது.",
+"Unit 4: இலாப நோக்கமற்ற அமைப்புகள் receipts and payments account, income and expenditure account தயாரிக்கின்றன.",
+"Unit 5: பணம் எங்கிருந்து வந்தது, எங்கே சென்றது என்பதை cash flow காட்டுகிறது. Ratios வணிகத்தின் நிலையை விளக்குகின்றன."]};
+function show(l){
+  $("sum").lang=l;$("sum").innerHTML=S[l].map(t=>`<p class="box">${t}</p>`).join("");
+  document.querySelectorAll("[data-l]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+}
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>show(b.dataset.l));show("gu");
+
+// Next deadline banner, from today's date
+const due=[["Assignment 1",new Date(2027,3,30)],["Assignment 2",new Date(2027,4,31)]];
+const today=new Date();today.setHours(0,0,0,0);
+const n=due.find(x=>x[1]>=today);
+if(n){const days=Math.round((n[1]-today)/864e5);
+  $("next").textContent=`Next deadline: ${n[0]}, ${n[1].toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})} (${days===0?"today":days+(days===1?" day left":" days left")})`;
+}else $("next").textContent="Both assignment deadlines have passed.";
+</script>
+</body>
+</html>
